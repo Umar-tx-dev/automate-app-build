@@ -21,3 +21,46 @@ jobs:
 
       - name: build app
         run: npm run build
+
+
+# caching & artifacts concept
+
+#         name: automate-app-build
+
+# on:
+#   push:
+#     branches: [main]
+
+# jobs:
+#   build-app:
+#     runs-on: ubuntu-latest
+
+#     steps:
+#       # 1️⃣ Checkout source code
+#       - uses: actions/checkout@v4
+
+#       # 2️⃣ Setup Node.js with caching for npm
+#       - name: setup Node.js
+#         uses: actions/setup-node@v4
+#         with:
+#           node-version: 22.6
+#           cache: 'npm'   # Enables automatic npm caching
+
+#       # 3️⃣ Install dependencies
+#       - name: install dependencies
+#         run: npm ci
+
+#       # 4️⃣ Build the app
+#       - name: build app
+#         run: npm run build
+
+#       # 5️⃣ Upload build artifacts
+#       - name: upload build artifacts
+#         uses: actions/upload-artifact@v4
+#         with:
+#           name: app-build
+#           path: |
+#             dist/
+#             build/
+#             # adjust according to your build folder
+
